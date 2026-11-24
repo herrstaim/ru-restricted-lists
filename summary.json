@@ -114,7 +114,7 @@
       "domains": 26,
       "fqdn": 26,
       "regexp": 0,
-      "ipv4": 80,
+      "ipv4": 81,
       "ipv6": 42
     },
     {
@@ -605,7 +605,7 @@
       "domains": 273,
       "fqdn": 277,
       "regexp": 1,
-      "ipv4": 109,
+      "ipv4": 110,
       "ipv6": 46
     },
     {
@@ -653,7 +653,7 @@
       "domains": 72,
       "fqdn": 72,
       "regexp": 0,
-      "ipv4": 90,
+      "ipv4": 91,
       "ipv6": 42
     },
     {
