@@ -115,7 +115,7 @@
       "fqdn": 26,
       "regexp": 0,
       "ipv4": 81,
-      "ipv6": 42
+      "ipv6": 43
     },
     {
       "id": "whatsapp",
@@ -606,7 +606,7 @@
       "fqdn": 277,
       "regexp": 1,
       "ipv4": 110,
-      "ipv6": 46
+      "ipv6": 47
     },
     {
       "id": "group-ai",
@@ -654,7 +654,7 @@
       "fqdn": 72,
       "regexp": 0,
       "ipv4": 91,
-      "ipv6": 42
+      "ipv6": 43
     },
     {
       "id": "group-video",

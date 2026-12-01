@@ -10,7 +10,7 @@
 | anthropic | Anthropic | ai | geoblock | да | 25 | 1 | 0 |
 | xai | xAI | ai | geoblock | нет | 5 | 0 | 0 |
 | twitter | X Corp | social | rkn | да | 23 | 10 | 0 |
-| meta | Meta | social | rkn | да | 26 | 81 | 42 |
+| meta | Meta | social | rkn | да | 26 | 81 | 43 |
 | whatsapp | Meta | messengers | rkn | да | 9 | 34 | 2 |
 | telegram | Telegram | messengers | rkn | да | 21 | 10 | 4 |
 | microsoft-copilot | Microsoft | ai | geoblock | нет | 4 | 0 | 0 |
@@ -51,11 +51,11 @@
 
 ## Агрегаты
 
-- `all`: 273 доменов, 110 IPv4, 46 IPv6
+- `all`: 273 доменов, 110 IPv4, 47 IPv6
 - `group-ai`: 109 доменов, 1 IPv4, 0 IPv6
 - `group-dev`: 2 доменов, 0 IPv4, 0 IPv6
 - `group-foreign`: 13 доменов, 0 IPv4, 0 IPv6
 - `group-messengers`: 56 доменов, 52 IPv4, 6 IPv6
 - `group-other`: 31 доменов, 0 IPv4, 0 IPv6
-- `group-social`: 72 доменов, 91 IPv4, 42 IPv6
+- `group-social`: 72 доменов, 91 IPv4, 43 IPv6
 - `group-video`: 23 доменов, 0 IPv4, 0 IPv6
