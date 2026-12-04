@@ -59,8 +59,8 @@
       "restriction": "geoblock",
       "verified": true,
       "in_all": true,
-      "domains": 25,
-      "fqdn": 25,
+      "domains": 29,
+      "fqdn": 29,
       "regexp": 1,
       "ipv4": 0,
       "ipv6": 0
@@ -602,16 +602,16 @@
   "aggregates": [
     {
       "id": "all",
-      "domains": 273,
-      "fqdn": 277,
+      "domains": 277,
+      "fqdn": 281,
       "regexp": 1,
       "ipv4": 110,
       "ipv6": 47
     },
     {
       "id": "group-ai",
-      "domains": 109,
-      "fqdn": 110,
+      "domains": 113,
+      "fqdn": 114,
       "regexp": 1,
       "ipv4": 1,
       "ipv6": 0

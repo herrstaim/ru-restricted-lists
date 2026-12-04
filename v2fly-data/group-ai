@@ -68,6 +68,8 @@ domain:modelcontextprotocol.io
 domain:notebooklm.google
 domain:notebooklm.google.com
 domain:o1158394.ingest.us.sentry.io
+domain:o207216.ingest.sentry.io
+domain:o207216.ingest.us.sentry.io
 domain:o33249.ingest.sentry.io
 domain:o33249.ingest.us.sentry.io
 domain:oaistatic.com
@@ -83,6 +85,7 @@ domain:openaiassets.blob.core.windows.net
 domain:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 domain:openaicom.imgix.net
 domain:openaicomproductionae4b.blob.core.windows.net
+domain:openaimerge.com
 domain:origin-tracker.githubusercontent.com
 domain:perplexity.ai
 domain:poe.com
@@ -92,6 +95,7 @@ domain:production-openaicom-storage.azureedge.net
 domain:replit.com
 domain:robinfrontend-pa.googleapis.com
 domain:runwayml.com
+domain:searchgpt.com
 domain:servd-anthropic-website.b-cdn.net
 domain:sora.com
 domain:speechs3proto2-pa.googleapis.com

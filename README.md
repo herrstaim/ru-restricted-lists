@@ -6,7 +6,7 @@
 | youtube | Google | video | rkn | да | 21 | 0 | 0 |
 | google-meet | Google | other | throttle | да | 5 | 0 | 0 |
 | google-play | Google | other | geoblock | нет | 12 | 0 | 0 |
-| openai | OpenAI | ai | geoblock | да | 25 | 0 | 0 |
+| openai | OpenAI | ai | geoblock | да | 29 | 0 | 0 |
 | anthropic | Anthropic | ai | geoblock | да | 25 | 1 | 0 |
 | xai | xAI | ai | geoblock | нет | 5 | 0 | 0 |
 | twitter | X Corp | social | rkn | да | 23 | 10 | 0 |
@@ -51,8 +51,8 @@
 
 ## Агрегаты
 
-- `all`: 273 доменов, 110 IPv4, 47 IPv6
-- `group-ai`: 109 доменов, 1 IPv4, 0 IPv6
+- `all`: 277 доменов, 110 IPv4, 47 IPv6
+- `group-ai`: 113 доменов, 1 IPv4, 0 IPv6
 - `group-dev`: 2 доменов, 0 IPv4, 0 IPv6
 - `group-foreign`: 13 доменов, 0 IPv4, 0 IPv6
 - `group-messengers`: 56 доменов, 52 IPv4, 6 IPv6
