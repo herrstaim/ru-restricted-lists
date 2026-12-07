@@ -1,0 +1,10 @@
+amb-staging.chatgpt.com
+api.chatgpt.com
+chatgpt.com
+hooks-staging.chatgpt.com
+learn.chatgpt.com
+operator.chatgpt.com
+privacy-pass-issuer.api.chatgpt.com
+search.chatgpt.com
+sora.chatgpt.com
+ws.chatgpt.com
