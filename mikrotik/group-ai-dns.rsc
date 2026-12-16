@@ -87,6 +87,7 @@ add name=openaiassets.blob.core.windows.net type=FWD forward-to=1.1.1.1 match-su
 add name=openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
 add name=openaicom.imgix.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
 add name=openaicomproductionae4b.blob.core.windows.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
+add name=openaifoundation.org type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
 add name=openaimerge.com type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
 add name=origin-tracker.githubusercontent.com type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"
 add name=perplexity.ai type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-group-ai"

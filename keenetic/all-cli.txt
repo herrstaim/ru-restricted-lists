@@ -152,6 +152,7 @@ include openaiassets.blob.core.windows.net
 include openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 include openaicom.imgix.net
 include openaicomproductionae4b.blob.core.windows.net
+include openaifoundation.org
 include openaimerge.com
 include patreon.com
 include patreonusercontent.com
@@ -248,10 +249,10 @@ include wa.me
 include whatsapp.biz
 include whatsapp.cc
 include whatsapp.com
-include whatsapp.info
 exit
 dns-proxy route object-group rr_all_1 Wireguard1 auto
 object-group fqdn rr_all_2
+include whatsapp.info
 include whatsapp.net
 include whatsapp.org
 include whatsapp.tv

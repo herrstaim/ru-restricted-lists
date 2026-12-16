@@ -24,6 +24,7 @@ add name=openaiassets.blob.core.windows.net type=FWD forward-to=1.1.1.1 match-su
 add name=openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
 add name=openaicom.imgix.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
 add name=openaicomproductionae4b.blob.core.windows.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
+add name=openaifoundation.org type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
 add name=openaimerge.com type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
 add name=production-openaicom-storage.azureedge.net type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
 add name=searchgpt.com type=FWD forward-to=1.1.1.1 match-subdomain=yes address-list=vpn_domains comment="rr-openai"
